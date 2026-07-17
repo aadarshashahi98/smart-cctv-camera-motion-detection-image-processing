@@ -1,0 +1,96 @@
+# ==== Python ====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+
+# ==== Virtual environments ====
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# ==== Environment / secrets ====
+.env
+.env.*
+*.cfg
+!setup.cfg
+config.ini
+secrets.json
+credentials.json
+*.pem
+*.key
+
+# ==== IDE / editor ====
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ==== Logs ====
+*.log
+logs/
+
+# ==== Project-specific: camera media & data ====
+# Recorded / captured videos
+recordings/
+videos/
+clips/
+footage/
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.h264
+
+# Motion-detected snapshots / frames
+snapshots/
+frames/
+captures/
+*.jpg
+*.jpeg
+*.png
+!docs/**/*.png
+!assets/**/*.png
+
+# Uploaded / synced media (cloud upload staging folders)
+uploads/
+upload_queue/
+tmp_uploads/
+sync_cache/
+
+# ==== Model / detection artifacts ====
+# If using OpenCV/YOLO/TensorFlow models downloaded locally
+models/
+*.pt
+*.onnx
+*.pb
+*.h5
+*.tflite
+*.caffemodel
+haarcascades/
+
+# ==== Database / storage ====
+*.db
+*.sqlite3
+*.db-journal
+
+# ==== Docker ====
+*.pid
+docker-compose.override.yml
+
+# ==== Jupyter (if used for prototyping detection algo) ====
+.ipynb_checkpoints/
+
+# ==== OS junk ====
+desktop.ini
